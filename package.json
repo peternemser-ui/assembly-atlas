@@ -1,0 +1,27 @@
+{
+  "name": "assembly-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Universal instruction-document studio: ingest existing instructions, lay them out like a professional flat-pack manual, and ship print and interactive editions in ten languages.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "app:dev": "npm --workspace @atlas/app run dev",
+    "app:build": "npm --workspace @atlas/app run build",
+    "print:sample": "tsx scripts/print-sample.ts",
+    "import:sample": "tsx scripts/import-sample.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "playwright": "^1.49.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

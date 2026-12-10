@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@atlas/core": ["./packages/core/src/index.ts"],
+      "@atlas/ingest": ["./packages/ingest/src/index.ts"],
+      "@atlas/layout": ["./packages/layout/src/index.ts"],
+      "@atlas/pictograms": ["./packages/pictograms/src/index.ts"],
+      "@atlas/i18n": ["./packages/i18n/src/index.ts"],
+      "@atlas/render-print": ["./packages/render-print/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*", "packages/*/tests/**/*", "scripts/**/*"],
+  "exclude": ["node_modules", "packages/app"]
+}

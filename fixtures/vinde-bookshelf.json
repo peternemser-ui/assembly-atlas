@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "id": "vinde-bookshelf",
+  "meta": {
+    "title": {
+      "en": "VINDE bookshelf",
+      "zh": "VINDE 书架",
+      "es": "Librería VINDE",
+      "hi": "VINDE बुकशेल्फ़",
+      "ar": "مكتبة VINDE",
+      "fr": "Bibliothèque VINDE",
+      "pt": "Estante VINDE",
+      "ru": "Стеллаж VINDE",
+      "ja": "VINDE 本棚",
+      "de": "VINDE Bücherregal"
+    },
+    "subtitle": {
+      "en": "Assembly instructions",
+      "zh": "组装说明",
+      "es": "Instrucciones de montaje",
+      "hi": "असेंबली निर्देश",
+      "ar": "تعليمات التجميع",
+      "fr": "Notice de montage",
+      "pt": "Instruções de montagem",
+      "ru": "Инструкция по сборке",
+      "ja": "組み立て説明書",
+      "de": "Montageanleitung"
+    },
+    "productCode": "VINDE 802.611.90",
+    "version": "1.0",
+    "created": "2026-12-10",
+    "difficulty": 2,
+    "durationMin": 45,
+    "people": 2
+  },
+  "languages": ["en", "zh", "es", "hi", "ar", "fr", "pt", "ru", "ja", "de"],
+  "defaultLanguage": "en",
+  "parts": [
+    {
+      "id": "P1",
+      "name": {
+        "en": "Side panel",
+        "zh": "侧板",
+        "es": "Panel lateral",
+        "hi": "साइड पैनल",
+        "ar": "لوح جانبي",
+        "fr": "Panneau latéral",
+        "pt": "Painel lateral",
+        "ru": "Боковая панель",
+        "ja": "側板",
+        "de": "Seitenwand"
+      },
+      "qty": 2,
+      "icon": { "kind": "pictogram", "name": "panel" },
+      "dims": "1800 × 280 × 18 mm"
+    },
+    {
+      "id": "P2",
+      "name": {
+        "en": "Shelf",
+        "zh": "搁板",
+        "es": "Estante",
+        "hi": "शेल्फ़",
+        "ar": "رف",
+        "fr": "Tablette",
+        "pt": "Prateleira",
+        "ru": "Полка",
+        "ja": "棚板",
+        "de": "Regalboden"
+      },
+      "qty": 5,
+      "icon": { "kind": "pictogram", "name": "shelf-board" },
+      "dims": "760 × 260 × 18 mm"
+    },
+    {
+      "id": "P3",
+      "name": {
+        "en": "Back panel",
+        "zh": "背板",
+        "es": "Panel trasero",
+        "hi": "पिछला पैनल",
+        "ar": "لوح خلفي",
+        "fr": "Panneau arrière",
+        "pt": "Painel traseiro",
+        "ru": "Задняя стенка",
+        "ja": "背板",
+        "de": "Rückwand"
+      },
+      "qty": 1,
+      "icon": { "kind": "pictogram", "name": "panel" },
+      "dims": "1792 × 772 × 3 mm"
+    },
+    {
+      "id": "P4",
+      "name": {
+        "en": "Cam lock",
+        "zh": "偏心锁扣",
+        "es": "Cierre excéntrico",
+        "hi": "कैम लॉक",
+        "ar": "قفل كامة",
+        "fr": "Excentrique",
+        "pt": "Fecho excêntrico",
+        "ru": "Эксцентрик",
+        "ja": "カムロック",
+        "de": "Exzenter"
+      },
+      "qty": 16,
+      "icon": { "kind": "pictogram", "name": "cam-lock" },
+      "dims": "ø 15 × 12 mm"
+    },
+    {
+      "id": "P5",
+      "name": {
+        "en": "Cam bolt",
+        "zh": "偏心螺栓",
+        "es": "Perno excéntrico",
+        "hi": "कैम बोल्ट",
+        "ar": "مسمار كامة",
+        "fr": "Boulon d'excentrique",
+        "pt": "Pino de fixação",
+        "ru": "Болт эксцентрика",
+        "ja": "カムボルト",
+        "de": "Exzenterbolzen"
+      },
+      "qty": 16,
+      "icon": { "kind": "pictogram", "name": "bolt" },
+      "dims": "M6 × 34 mm"
+    },
+    {
+      "id": "P6",
+      "name": {
+        "en": "Wooden dowel",
+        "zh": "木榫",
+        "es": "Espiga de madera",
+        "hi": "लकड़ी का डॉवेल",
+        "ar": "وتد خشبي",
+        "fr": "Cheville en bois",
+        "pt": "Cavilha de madeira",
+        "ru": "Деревянный шкант",
+        "ja": "木ダボ",
+        "de": "Holzdübel"
+      },
+      "qty": 12,
+      "icon": { "kind": "pictogram", "name": "dowel" },
+      "dims": "ø 8 × 30 mm"
+    },
+    {
+      "id": "P7",
+      "name": {
+        "en": "Nail",
+        "zh": "钉子",
+        "es": "Clavo",
+        "hi": "कील",
+        "ar": "مسمار",
+        "fr": "Clou",
+        "pt": "Prego",
+        "ru": "Гвоздь",
+        "ja": "釘",
+        "de": "Nagel"
+      },
+      "qty": 24,
+      "dims": "1.4 × 20 mm"
+    },
+    {
+      "id": "P8",
+      "name": {
+        "en": "Wall-anchor bracket",
+        "zh": "墙面固定件",
+        "es": "Anclaje de pared",
+        "hi": "दीवार ब्रैकेट",
+        "ar": "مشبك تثبيت بالحائط",
+        "fr": "Fixation murale",
+        "pt": "Suporte de fixação à parede",
+        "ru": "Настенное крепление",
+        "ja": "壁固定金具",
+        "de": "Wandbefestigungsbeschlag"
+      },
+      "qty": 1,
+      "icon": { "kind": "pictogram", "name": "bracket" }
+    },
+    {
+      "id": "P9",
+      "name": {
+        "en": "Wall screw",
+        "zh": "墙面螺丝",
+        "es": "Tornillo para pared",
+        "hi": "दीवार स्क्रू",
+        "ar": "برغي جداري",
+        "fr": "Vis murale",
+        "pt": "Parafuso de parede",
+        "ru": "Шуруп для стены",
+        "ja": "壁用ねじ",
+        "de": "Wandschraube"
+      },
+      "qty": 2,
+      "icon": { "kind": "pictogram", "name": "screw" },
+      "dims": "4 × 40 mm"
+    },
+    {
+      "id": "P10",
+      "name": {
+        "en": "Wall plug",
+        "zh": "膨胀塞",
+        "es": "Taco",
+        "hi": "वॉल प्लग",
+        "ar": "خابور جداري",
+        "fr": "Cheville murale",
+        "pt": "Bucha",
+        "ru": "Дюбель",
+        "ja": "壁用アンカー",
+        "de": "Wanddübel"
+      },
+      "qty": 2,
+      "dims": "ø 8 × 40 mm"
+    }
+  ],
+  "tools": [
+    {
+      "id": "T1",
+      "name": {
+        "en": "Phillips screwdriver",
+        "zh": "十字螺丝刀",
+        "es": "Destornillador de estrella",
+        "hi": "फ़िलिप्स पेचकस",
+        "ar": "مفك صليبي",
+        "fr": "Tournevis cruciforme",
+        "pt": "Chave Phillips",
+        "ru": "Крестовая отвёртка",
+        "ja": "プラスドライバー",
+        "de": "Kreuzschlitzschraubendreher"
+      },
+      "icon": { "kind": "pictogram", "name": "screwdriver-ph" }
+    },
+    {
+      "id": "T2",
+      "name": {
+        "en": "Hammer",
+        "zh": "锤子",
+        "es": "Martillo",
+        "hi": "हथौड़ा",
+        "ar": "مطرقة",
+        "fr": "Marteau",
+        "pt": "Martelo",
+        "ru": "Молоток",
+        "ja": "ハンマー",
+        "de": "Hammer"
+      },
+      "icon": { "kind": "pictogram", "name": "hammer" }
+    }
+  ],
+  "warnings": [
+    {
+      "id": "W1",
+      "level": "caution",
+      "text": {
+        "en": "Assemble with two people.",
+        "zh": "需两人共同组装。",
+        "es": "Móntalo entre dos personas.",
+        "hi": "दो लोग मिलकर जोड़ें।",
+        "ar": "يُجمَّع بواسطة شخصين.",
+        "fr": "Montez-le à deux.",
+        "pt": "Monte com duas pessoas.",
+        "ru": "Собирайте вдвоём.",
+        "ja": "二人で組み立ててください。",
+        "de": "Zu zweit aufbauen."
+      },
+      "icon": { "kind": "pictogram", "name": "two-people" }
+    },
+    {
+      "id": "W2",
+      "level": "danger",
+      "text": {
+        "en": "Tipping hazard. Anchor the unit to the wall.",
+        "zh": "有倾倒危险。必须将柜体固定在墙上。",
+        "es": "Peligro de vuelco. Fija el mueble a la pared.",
+        "hi": "गिरने का ख़तरा। यूनिट को दीवार से जोड़ें।",
+        "ar": "خطر الانقلاب. ثبِّت القطعة بالجدار.",
+        "fr": "Risque de basculement. Fixez le meuble au mur.",
+        "pt": "Perigo de tombamento. Fixe o móvel à parede.",
+        "ru": "Опасность опрокидывания. Закрепите стеллаж на стене.",
+        "ja": "転倒の危険。必ず壁に固定してください。",
+        "de": "Kippgefahr. Möbel an der Wand verankern."
+      },
+      "icon": { "kind": "pictogram", "name": "warning-triangle" }
+    },
+    {
+      "id": "W3",
+      "level": "note",
+      "text": {
+        "en": "Do not hammer the cam locks.",
+        "zh": "请勿敲打偏心锁扣。",
+        "es": "No golpees los cierres excéntricos.",
+        "hi": "कैम लॉक पर हथौड़ा न चलाएँ।",
+        "ar": "لا تطرق أقفال الكامة بالمطرقة.",
+        "fr": "Ne frappez pas les excentriques.",
+        "pt": "Não martele os fechos excêntricos.",
+        "ru": "Не забивайте эксцентрики молотком.",
+        "ja": "カムロックを叩かないでください。",
+        "de": "Exzenter nicht einschlagen."
+      },
+      "icon": { "kind": "pictogram", "name": "no-hammer" }
+    }
+  ],
+  "steps": [
+    {
+      "id": "unpack",
+      "index": 1,
+      "title": {
+        "en": "Unpack and check",
+        "zh": "开箱清点",
+        "es": "Desembala y comprueba",
+        "hi": "खोलें और जाँचें",
+        "ar": "أفرغ وتحقق",
+        "fr": "Déballez et vérifiez",
+        "pt": "Desembale e confira",
+        "ru": "Распакуйте и проверьте",
+        "ja": "開梱と確認",
+        "de": "Auspacken und prüfen"
+      },
+      "text": {
+        "en": "Unpack all parts. Check against the list.",
+        "zh": "取出所有零件，对照清单核查。",
+        "es": "Saca todas las piezas y compruébalas.",
+        "hi": "सभी पुर्ज़े निकालें और सूची से मिलाएँ।",
+        "ar": "أخرج كل القطع وتحقق من القائمة.",
+        "fr": "Sortez toutes les pièces et vérifiez-les.",
+        "pt": "Retire todas as peças e confira na lista.",
+        "ru": "Достаньте все детали и сверьте со списком.",
+        "ja": "部品をすべて出し、リストと照合します。",
+        "de": "Alle Teile auspacken und mit der Liste vergleichen."
+      },
+      "usesParts": [],
+      "usesTools": [],
+      "warnings": [],
+      "illustration": {
+        "kind": "action",
+        "aspect": 1.6,
+        "actors": [
+          { "ref": { "kind": "pictogram", "name": "box-open" }, "transform": { "x": 32, "y": 52, "scale": 1.4 } },
+          { "ref": { "kind": "pictogram", "name": "check" }, "transform": { "x": 72, "y": 28, "scale": 0.7 } }
+        ],
+        "arrows": []
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P4", "qty": 16 },
+        { "kind": "count", "partId": "P5", "qty": 16 },
+        { "kind": "count", "partId": "P6", "qty": 12 },
+        { "kind": "count", "partId": "P7", "qty": 24 }
+      ],
+      "estMinutes": 5
+    },
+    {
+      "id": "floor",
+      "index": 2,
+      "title": {
+        "en": "Protect the floor",
+        "zh": "保护地板",
+        "es": "Protege el suelo",
+        "hi": "फ़र्श बचाएँ",
+        "ar": "احمِ الأرضية",
+        "fr": "Protégez le sol",
+        "pt": "Proteja o chão",
+        "ru": "Защитите пол",
+        "ja": "床を保護",
+        "de": "Boden schützen"
+      },
+      "text": {
+        "en": "Lay the carton flat. Work on it.",
+        "zh": "将纸箱铺平，在上面组装。",
+        "es": "Extiende el cartón y trabaja encima.",
+        "hi": "गत्ता बिछाएँ और उसी पर काम करें।",
+        "ar": "افرش الكرتون واعمل فوقه.",
+        "fr": "Étalez le carton et travaillez dessus.",
+        "pt": "Estenda o papelão e trabalhe sobre ele.",
+        "ru": "Расстелите картон и работайте на нём.",
+        "ja": "段ボールを敷き、その上で作業します。",
+        "de": "Karton ausbreiten und darauf arbeiten."
+      },
+      "usesParts": [],
+      "usesTools": [],
+      "warnings": [],
+      "illustration": {
+        "kind": "action",
+        "aspect": 1.6,
+        "actors": [
+          { "ref": { "kind": "pictogram", "name": "panel" }, "transform": { "x": 50, "y": 68, "scale": 1.8 }, "ghost": true },
+          { "ref": { "kind": "pictogram", "name": "hand-press" }, "transform": { "x": 50, "y": 32, "scale": 0.9 } }
+        ],
+        "arrows": [
+          { "kind": "press", "from": { "x": 50, "y": 38 }, "to": { "x": 50, "y": 56 } }
+        ]
+      },
+      "callouts": [],
+      "estMinutes": 2
+    },
+    {
+      "id": "cam-locks",
+      "index": 3,
+      "title": {
+        "en": "Insert cam locks",
+        "zh": "装入偏心锁扣",
+        "es": "Inserta los cierres",
+        "hi": "कैम लॉक लगाएँ",
+        "ar": "ركِّب أقفال الكامة",
+        "fr": "Insérez les excentriques",
+        "pt": "Insira os fechos",
+        "ru": "Вставьте эксцентрики",
+        "ja": "カムロックを挿入",
+        "de": "Exzenter einsetzen"
+      },
+      "text": {
+        "en": "Press cam locks into the side panels.",
+        "zh": "将偏心锁扣按入侧板。",
+        "es": "Presiona los cierres excéntricos en los paneles laterales.",
+        "hi": "कैम लॉक को साइड पैनल में दबाएँ।",
+        "ar": "اضغط أقفال الكامة في اللوحين الجانبيين.",
+        "fr": "Enfoncez les excentriques dans les panneaux latéraux.",
+        "pt": "Pressione os fechos excêntricos nos painéis laterais.",
+        "ru": "Вдавите эксцентрики в боковые панели.",
+        "ja": "カムロックを側板に押し込みます。",
+        "de": "Exzenter in die Seitenwände eindrücken."
+      },
+      "usesParts": [
+        { "partId": "P1", "qty": 2 },
+        { "partId": "P4", "qty": 16 }
+      ],
+      "usesTools": [],
+      "warnings": ["W3"],
+      "illustration": {
+        "kind": "detail",
+        "aspect": 1.4,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 42, "y": 60, "scale": 1.5 } },
+          { "ref": { "kind": "pictogram", "name": "cam-lock" }, "transform": { "x": 70, "y": 24, "scale": 0.8 }, "count": 16 },
+          { "ref": { "kind": "pictogram", "name": "hand-press" }, "transform": { "x": 86, "y": 44, "scale": 0.7 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 70, "y": 30 }, "to": { "x": 54, "y": 48 } }
+        ],
+        "zoom": {
+          "cx": 54,
+          "cy": 50,
+          "r": 9,
+          "content": [
+            { "ref": { "kind": "pictogram", "name": "cam-lock" }, "transform": { "x": 50, "y": 50, "scale": 1.6, "rotate": 90 } }
+          ]
+        }
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P4", "qty": 16 },
+        {
+          "kind": "zoom",
+          "note": {
+            "en": "Arrow faces the panel edge.",
+            "zh": "箭头朝向板边。",
+            "es": "La flecha apunta al borde.",
+            "hi": "तीर किनारे की ओर रखें।",
+            "ar": "السهم نحو حافة اللوح.",
+            "fr": "La flèche vers le bord.",
+            "pt": "A seta aponta para a borda.",
+            "ru": "Стрелка — к кромке панели.",
+            "ja": "矢印を板の縁に向けます。",
+            "de": "Pfeil zeigt zur Plattenkante."
+          }
+        },
+        { "kind": "warning", "warningId": "W3" }
+      ],
+      "estMinutes": 5
+    },
+    {
+      "id": "dowels",
+      "index": 4,
+      "title": {
+        "en": "Insert dowels",
+        "zh": "装入木榫",
+        "es": "Coloca las espigas",
+        "hi": "डॉवेल लगाएँ",
+        "ar": "ركِّب الأوتاد",
+        "fr": "Insérez les chevilles",
+        "pt": "Insira as cavilhas",
+        "ru": "Вставьте шканты",
+        "ja": "ダボを挿入",
+        "de": "Dübel einsetzen"
+      },
+      "text": {
+        "en": "Push dowels into the open holes.",
+        "zh": "将木榫插入孔中。",
+        "es": "Introduce las espigas en los orificios.",
+        "hi": "डॉवेल को खुले छेदों में डालें।",
+        "ar": "أدخل الأوتاد في الثقوب.",
+        "fr": "Enfoncez les chevilles dans les trous.",
+        "pt": "Encaixe as cavilhas nos furos.",
+        "ru": "Вставьте шканты в открытые отверстия.",
+        "ja": "ダボを穴に差し込みます。",
+        "de": "Dübel in die offenen Bohrungen stecken."
+      },
+      "usesParts": [
+        { "partId": "P6", "qty": 12 }
+      ],
+      "usesTools": [],
+      "warnings": [],
+      "illustration": {
+        "kind": "detail",
+        "aspect": 1.4,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 40, "y": 60, "scale": 1.5 }, "ghost": true },
+          { "ref": { "kind": "pictogram", "name": "dowel" }, "transform": { "x": 68, "y": 26, "scale": 0.7 }, "count": 12 },
+          { "ref": { "kind": "pictogram", "name": "hand-press" }, "transform": { "x": 84, "y": 42, "scale": 0.7 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 68, "y": 32 }, "to": { "x": 50, "y": 50 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P6", "qty": 12 }
+      ],
+      "estMinutes": 3
+    },
+    {
+      "id": "bottom-shelf",
+      "index": 5,
+      "title": {
+        "en": "Fit the bottom shelf",
+        "zh": "安装底板",
+        "es": "Monta el estante inferior",
+        "hi": "निचली शेल्फ़ लगाएँ",
+        "ar": "ركِّب الرف السفلي",
+        "fr": "Posez la tablette basse",
+        "pt": "Monte a prateleira inferior",
+        "ru": "Установите нижнюю полку",
+        "ja": "底板を取り付け",
+        "de": "Unteren Boden montieren"
+      },
+      "text": {
+        "en": "Attach the bottom shelf. Turn cams clockwise.",
+        "zh": "装上底层搁板，顺时针转动锁扣。",
+        "es": "Fija el estante inferior y gira los cierres.",
+        "hi": "निचली शेल्फ़ जोड़ें, लॉक घड़ी की दिशा में घुमाएँ।",
+        "ar": "ثبِّت الرف السفلي وأدر الأقفال باتجاه عقارب الساعة.",
+        "fr": "Fixez la tablette basse, tournez les excentriques.",
+        "pt": "Fixe a prateleira inferior e gire os fechos.",
+        "ru": "Закрепите нижнюю полку, поверните эксцентрики по часовой.",
+        "ja": "底板を取り付け、カムを時計回りに回します。",
+        "de": "Unteren Boden ansetzen, Exzenter im Uhrzeigersinn drehen."
+      },
+      "usesParts": [
+        { "partId": "P2", "qty": 1 },
+        { "partId": "P5", "qty": 4 }
+      ],
+      "usesTools": ["T1"],
+      "warnings": [],
+      "illustration": {
+        "kind": "exploded",
+        "aspect": 1.2,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 20, "y": 50, "scale": 1.6 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 80, "y": 50, "scale": 1.6, "flip": true }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 72, "scale": 1.2 } },
+          { "ref": { "kind": "part", "partId": "P5" }, "transform": { "x": 36, "y": 28, "scale": 0.6 }, "count": 4 },
+          { "ref": { "kind": "pictogram", "name": "screwdriver-ph" }, "transform": { "x": 86, "y": 18, "scale": 0.6 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 36, "y": 32 }, "to": { "x": 42, "y": 64 } },
+          { "kind": "rotate-cw", "from": { "x": 74, "y": 66 }, "to": { "x": 80, "y": 60 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P5", "qty": 4 }
+      ],
+      "estMinutes": 5
+    },
+    {
+      "id": "mid-shelves",
+      "index": 6,
+      "title": {
+        "en": "Add the middle shelves",
+        "zh": "安装中层搁板",
+        "es": "Añade los estantes centrales",
+        "hi": "बीच की शेल्फ़ें लगाएँ",
+        "ar": "ركِّب الرفوف الوسطى",
+        "fr": "Ajoutez les tablettes centrales",
+        "pt": "Adicione as prateleiras centrais",
+        "ru": "Установите средние полки",
+        "ja": "中段の棚板を取り付け",
+        "de": "Mittlere Böden einsetzen"
+      },
+      "text": {
+        "en": "Fit three middle shelves. Lock each cam.",
+        "zh": "装上三块中层搁板，逐一锁紧。",
+        "es": "Coloca los tres estantes centrales y bloquéalos.",
+        "hi": "तीन बीच की शेल्फ़ें लगाएँ, हर लॉक कसें।",
+        "ar": "ثبِّت الرفوف الثلاثة الوسطى وأحكم الأقفال.",
+        "fr": "Posez les trois tablettes centrales, verrouillez chaque excentrique.",
+        "pt": "Monte as três prateleiras centrais e trave os fechos.",
+        "ru": "Поставьте три средние полки, затяните эксцентрики.",
+        "ja": "中段の棚板3枚を取り付け、固定します。",
+        "de": "Drei mittlere Böden einsetzen, jeden Exzenter verriegeln."
+      },
+      "usesParts": [
+        { "partId": "P2", "qty": 3 },
+        { "partId": "P5", "qty": 8 }
+      ],
+      "usesTools": ["T1"],
+      "warnings": [],
+      "illustration": {
+        "kind": "exploded",
+        "aspect": 1.2,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 20, "y": 50, "scale": 1.6 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 80, "y": 50, "scale": 1.6, "flip": true }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 78, "scale": 1.2 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 60, "scale": 1.2 } },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 44, "scale": 1.2 } },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 28, "scale": 1.2 } },
+          { "ref": { "kind": "pictogram", "name": "screwdriver-ph" }, "transform": { "x": 86, "y": 16, "scale": 0.6 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 50, "y": 22 }, "to": { "x": 50, "y": 26 } },
+          { "kind": "straight", "from": { "x": 50, "y": 38 }, "to": { "x": 50, "y": 42 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P5", "qty": 8 },
+        {
+          "kind": "measure",
+          "text": {
+            "en": "Shelf spacing 280 mm",
+            "zh": "搁板间距 280 mm",
+            "es": "Separación entre estantes: 280 mm",
+            "hi": "शेल्फ़ अंतराल 280 mm",
+            "ar": "تباعد الرفوف 280 مم",
+            "fr": "Espacement des tablettes : 280 mm",
+            "pt": "Espaçamento entre prateleiras: 280 mm",
+            "ru": "Шаг полок 280 мм",
+            "ja": "棚板間隔 280 mm",
+            "de": "Bodenabstand 280 mm"
+          }
+        }
+      ],
+      "estMinutes": 7
+    },
+    {
+      "id": "top-shelf",
+      "index": 7,
+      "title": {
+        "en": "Fit the top shelf",
+        "zh": "安装顶板",
+        "es": "Monta el estante superior",
+        "hi": "ऊपरी शेल्फ़ लगाएँ",
+        "ar": "ركِّب الرف العلوي",
+        "fr": "Posez la tablette haute",
+        "pt": "Monte a prateleira superior",
+        "ru": "Установите верхнюю полку",
+        "ja": "天板を取り付け",
+        "de": "Oberen Boden montieren"
+      },
+      "text": {
+        "en": "Place the top shelf. Lock all cams.",
+        "zh": "装上顶板并全部锁紧。",
+        "es": "Coloca el estante superior y bloquea los cierres.",
+        "hi": "ऊपरी शेल्फ़ रखें और सभी लॉक कसें।",
+        "ar": "ضع الرف العلوي وأحكم كل الأقفال.",
+        "fr": "Placez la tablette haute, verrouillez tous les excentriques.",
+        "pt": "Coloque a prateleira superior e trave todos os fechos.",
+        "ru": "Положите верхнюю полку, затяните все эксцентрики.",
+        "ja": "天板をのせ、すべて固定します。",
+        "de": "Oberen Boden aufsetzen, alle Exzenter verriegeln."
+      },
+      "usesParts": [
+        { "partId": "P2", "qty": 1 },
+        { "partId": "P5", "qty": 4 }
+      ],
+      "usesTools": ["T1"],
+      "warnings": [],
+      "illustration": {
+        "kind": "exploded",
+        "aspect": 1.2,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 20, "y": 55, "scale": 1.6 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 80, "y": 55, "scale": 1.6, "flip": true }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P2" }, "transform": { "x": 50, "y": 16, "scale": 1.2 } },
+          { "ref": { "kind": "pictogram", "name": "screwdriver-ph" }, "transform": { "x": 86, "y": 14, "scale": 0.6 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 50, "y": 22 }, "to": { "x": 50, "y": 32 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P5", "qty": 4 }
+      ],
+      "estMinutes": 4
+    },
+    {
+      "id": "back-panel",
+      "index": 8,
+      "title": {
+        "en": "Nail the back panel",
+        "zh": "钉上背板",
+        "es": "Clava el panel trasero",
+        "hi": "पिछला पैनल ठोकें",
+        "ar": "ثبِّت اللوح الخلفي",
+        "fr": "Clouez le panneau arrière",
+        "pt": "Pregue o painel traseiro",
+        "ru": "Прибейте заднюю стенку",
+        "ja": "背板を打ち付け",
+        "de": "Rückwand annageln"
+      },
+      "text": {
+        "en": "Square the frame. Nail the back panel on.",
+        "zh": "校正边框后将背板钉牢。",
+        "es": "Escuadra el mueble y clava el panel trasero.",
+        "hi": "ढाँचा सीधा करें, फिर पैनल कीलों से ठोकें।",
+        "ar": "اضبط تعامد الهيكل ثم ثبِّت اللوح بالمسامير.",
+        "fr": "Mettez le meuble d'équerre, clouez le panneau arrière.",
+        "pt": "Alinhe a estrutura e pregue o painel traseiro.",
+        "ru": "Выровняйте каркас и прибейте заднюю стенку.",
+        "ja": "枠を直角に合わせ、背板を釘で留めます。",
+        "de": "Korpus ausrichten und Rückwand annageln."
+      },
+      "usesParts": [
+        { "partId": "P3", "qty": 1 },
+        { "partId": "P7", "qty": 24 }
+      ],
+      "usesTools": ["T2"],
+      "warnings": [],
+      "illustration": {
+        "kind": "action",
+        "aspect": 1.2,
+        "actors": [
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 22, "y": 55, "scale": 1.6 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P3" }, "transform": { "x": 52, "y": 48, "scale": 1.5 } },
+          { "ref": { "kind": "part", "partId": "P7" }, "transform": { "x": 72, "y": 14, "scale": 0.5 }, "count": 24 },
+          { "ref": { "kind": "pictogram", "name": "hammer" }, "transform": { "x": 84, "y": 26, "scale": 0.7 } }
+        ],
+        "arrows": [
+          { "kind": "press", "from": { "x": 82, "y": 30 }, "to": { "x": 70, "y": 42 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "count", "partId": "P7", "qty": 24 },
+        {
+          "kind": "measure",
+          "text": {
+            "en": "Equal diagonals = square",
+            "zh": "对角线相等即方正",
+            "es": "Diagonales iguales = escuadrado",
+            "hi": "बराबर विकर्ण = सीधा ढाँचा",
+            "ar": "تساوي القطرين يعني التعامد",
+            "fr": "Diagonales égales = équerrage",
+            "pt": "Diagonais iguais = esquadro",
+            "ru": "Равные диагонали — каркас ровный",
+            "ja": "対角線が等しければ直角",
+            "de": "Gleiche Diagonalen = rechtwinklig"
+          }
+        }
+      ],
+      "estMinutes": 6
+    },
+    {
+      "id": "wall-anchor",
+      "index": 9,
+      "title": {
+        "en": "Anchor to the wall",
+        "zh": "固定到墙面",
+        "es": "Ancla a la pared",
+        "hi": "दीवार से जोड़ें",
+        "ar": "ثبِّت بالجدار",
+        "fr": "Fixez au mur",
+        "pt": "Fixe à parede",
+        "ru": "Закрепите на стене",
+        "ja": "壁に固定",
+        "de": "An der Wand verankern"
+      },
+      "text": {
+        "en": "Raise the unit. Fix the bracket to the wall.",
+        "zh": "立起柜体，将固定件装到墙上。",
+        "es": "Levanta el mueble y fija el anclaje a la pared.",
+        "hi": "यूनिट खड़ी करें, ब्रैकेट दीवार में कसें।",
+        "ar": "أوقف القطعة وثبِّت المشبك بالجدار.",
+        "fr": "Redressez le meuble, vissez la fixation au mur.",
+        "pt": "Levante o móvel e fixe o suporte à parede.",
+        "ru": "Поднимите стеллаж и закрепите крепление на стене.",
+        "ja": "本体を起こし、金具を壁に固定します。",
+        "de": "Möbel aufrichten, Beschlag an der Wand verschrauben."
+      },
+      "usesParts": [
+        { "partId": "P8", "qty": 1 },
+        { "partId": "P9", "qty": 2 },
+        { "partId": "P10", "qty": 2 }
+      ],
+      "usesTools": ["T1"],
+      "warnings": ["W1", "W2"],
+      "illustration": {
+        "kind": "action",
+        "aspect": 1.4,
+        "actors": [
+          { "ref": { "kind": "pictogram", "name": "two-people" }, "transform": { "x": 24, "y": 40, "scale": 1.0 } },
+          { "ref": { "kind": "part", "partId": "P1" }, "transform": { "x": 60, "y": 58, "scale": 1.4 }, "ghost": true },
+          { "ref": { "kind": "part", "partId": "P8" }, "transform": { "x": 66, "y": 28, "scale": 0.8 } },
+          { "ref": { "kind": "pictogram", "name": "warning-triangle" }, "transform": { "x": 88, "y": 14, "scale": 0.5 } }
+        ],
+        "arrows": [
+          { "kind": "straight", "from": { "x": 66, "y": 34 }, "to": { "x": 72, "y": 44 } }
+        ]
+      },
+      "callouts": [
+        { "kind": "warning", "warningId": "W2" },
+        { "kind": "count", "partId": "P9", "qty": 2 },
+        { "kind": "count", "partId": "P10", "qty": 2 }
+      ],
+      "estMinutes": 6
+    },
+    {
+      "id": "final-check",
+      "index": 10,
+      "title": {
+        "en": "Final check",
+        "zh": "最后检查",
+        "es": "Comprobación final",
+        "hi": "अंतिम जाँच",
+        "ar": "الفحص النهائي",
+        "fr": "Vérification finale",
+        "pt": "Verificação final",
+        "ru": "Финальная проверка",
+        "ja": "最終確認",
+        "de": "Endkontrolle"
+      },
+      "text": {
+        "en": "Check every fitting. Done.",
+        "zh": "检查所有连接件。完成。",
+        "es": "Revisa todas las fijaciones. Listo.",
+        "hi": "सभी जोड़ जाँचें। तैयार।",
+        "ar": "افحص كل الوصلات. انتهى.",
+        "fr": "Contrôlez toutes les fixations. Terminé.",
+        "pt": "Confira todas as fixações. Pronto.",
+        "ru": "Проверьте все соединения. Готово.",
+        "ja": "すべての接合部を確認。完成です。",
+        "de": "Alle Verbindungen prüfen. Fertig."
+      },
+      "usesParts": [],
+      "usesTools": [],
+      "warnings": [],
+      "illustration": {
+        "kind": "action",
+        "aspect": 1.6,
+        "actors": [
+          { "ref": { "kind": "pictogram", "name": "check" }, "transform": { "x": 48, "y": 40, "scale": 1.2 } },
+          { "ref": { "kind": "pictogram", "name": "phone-help" }, "transform": { "x": 80, "y": 55, "scale": 0.7 } }
+        ],
+        "arrows": []
+      },
+      "callouts": [],
+      "estMinutes": 2
+    }
+  ]
+}

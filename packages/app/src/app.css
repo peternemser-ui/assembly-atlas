@@ -1,0 +1,246 @@
+/*
+ * Assembly Atlas — interactive edition.
+ *
+ * One design system, two materials: light mode is the printed manual (warm
+ * white paper, ink, hairline rules); dark mode is the blueprint night (deep
+ * blue-graphite, pale ink). A single cobalt accent carries interaction and
+ * "current" state; red/amber/green appear only as functional semantics in
+ * import reports and layout conformance.
+ */
+@import "tailwindcss";
+
+/* Dark mode is class-driven: index.html applies .dark before first paint. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  /* printed manual */
+  --paper: #f8f8f5;
+  --plate: #ffffff;
+  --ink: #191c20;
+  --ink-mute: #5b6470;
+  --ink-faint: #878f9c;
+  --rule: #dcdee3;
+  --rule-strong: #b7bcc6;
+  --accent: #1d4fc7;
+  --accent-press: #16399b;
+  --on-accent: #ffffff;
+  --accent-wash: #e9eefb;
+  --ok: #1f7a3d;
+  --ok-wash: #e3f2e8;
+  --warn: #8a5a00;
+  --warn-wash: #faf0d6;
+  --danger: #b42318;
+  --danger-wash: #fbe9e7;
+  --zebra-a: #f1f1ec;
+  --zebra-b: #f8f8f5;
+  --elev-float: 0 12px 32px rgb(15 18 26 / 0.18);
+}
+
+.dark {
+  color-scheme: dark;
+  /* blueprint night */
+  --paper: #131720;
+  --plate: #1a2029;
+  --ink: #e8ebf2;
+  --ink-mute: #a0a8b8;
+  --ink-faint: #6e7787;
+  --rule: #2a3140;
+  --rule-strong: #3c4557;
+  --accent: #85acff;
+  --accent-press: #a9c4ff;
+  --on-accent: #0d1b3d;
+  --accent-wash: #1d2a47;
+  --ok: #5bbd79;
+  --ok-wash: #15291c;
+  --warn: #e0b24b;
+  --warn-wash: #2e2711;
+  --danger: #f2766b;
+  --danger-wash: #341b18;
+  --zebra-a: #10141c;
+  --zebra-b: #131720;
+  --elev-float: 0 12px 32px rgb(0 0 0 / 0.55);
+}
+
+@theme inline {
+  /* Single-accent discipline: the default palette is dropped so every color
+     in the app must come from a named token below. */
+  --color-*: initial;
+  --color-paper: var(--paper);
+  --color-plate: var(--plate);
+  --color-ink: var(--ink);
+  --color-ink-mute: var(--ink-mute);
+  --color-ink-faint: var(--ink-faint);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-accent: var(--accent);
+  --color-accent-press: var(--accent-press);
+  --color-on-accent: var(--on-accent);
+  --color-accent-wash: var(--accent-wash);
+  --color-ok: var(--ok);
+  --color-ok-wash: var(--ok-wash);
+  --color-warn: var(--warn);
+  --color-warn-wash: var(--warn-wash);
+  --color-danger: var(--danger);
+  --color-danger-wash: var(--danger-wash);
+
+  /* The print preview simulates paper output and never theme-flips. */
+  --color-page: #ffffff;
+  --color-print-ink: #16181b;
+  --color-print-mute: #596066;
+  --color-print-rule: #e3e3df;
+  --color-print-accent: #1d4fc7;
+
+  /* Geometric sans with CJK / Arabic / Devanagari coverage; no webfonts —
+     the app works with zero network requests at runtime. */
+  --font-sans:
+    'Avenir Next', 'Avenir', ui-sans-serif, system-ui, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Kaku Gothic ProN',
+    'Yu Gothic UI', 'Microsoft YaHei', 'Noto Sans', 'Noto Sans Arabic',
+    'Nirmala UI', 'Noto Sans Devanagari', sans-serif;
+
+  --radius-chip: 4px;
+  --radius-btn: 6px;
+  --radius-plate: 10px;
+
+  --shadow-float: var(--elev-float);
+  --shadow-page: 0 0 0 1px rgb(15 18 26 / 0.08), 0 2px 10px rgb(15 18 26 / 0.12);
+}
+
+@layer base {
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Rendered pictogram/scene SVG fills its container; strokes inherit color. */
+  .atlas-svg svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Pasteboard behind print-preview pages. */
+  .zebra {
+    background-image: repeating-linear-gradient(
+      45deg,
+      var(--zebra-a) 0 14px,
+      var(--zebra-b) 14px 28px
+    );
+  }
+
+  /* Big step numerals: the one display face of the app. */
+  .display-numeral {
+    font-weight: 200;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .label {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ink-mute);
+  }
+
+  .plate {
+    background-color: var(--plate);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-plate);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius-chip);
+    background-color: var(--plate);
+    padding: 0.25rem 0.5rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-btn);
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    padding: 0.4375rem 0.875rem;
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .btn-primary:not(:disabled):hover {
+    background-color: var(--accent-press);
+  }
+  .btn-outline {
+    border-color: var(--rule-strong);
+    background-color: var(--plate);
+    color: var(--ink);
+  }
+  .btn-outline:not(:disabled):hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .btn-ghost {
+    color: var(--ink-mute);
+  }
+  .btn-ghost:not(:disabled):hover {
+    color: var(--ink);
+    background-color: var(--accent-wash);
+  }
+  .btn-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: var(--radius-btn);
+    color: var(--ink-mute);
+    transition: background-color 120ms ease, color 120ms ease;
+  }
+  .btn-icon:hover {
+    color: var(--ink);
+    background-color: var(--accent-wash);
+  }
+
+  .select {
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius-btn);
+    background-color: var(--plate);
+    color: var(--ink);
+    font-size: 0.8125rem;
+    padding: 0.3125rem 0.5rem;
+  }
+}
